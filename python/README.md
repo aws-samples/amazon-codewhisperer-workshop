@@ -22,19 +22,19 @@ This code repository accompanies a workshop.  Use the workshop description and f
 
 ## Getting Help
 
-Use the community resources below for getting help with AWS CodeGuru Reviewer.
+Use the community resources below for getting help with Amazon CodeWhisperer.
 
 - Use GitHub issues to report bugs and request features.
 - Open a support ticket with [AWS Support](https://docs.aws.amazon.com/awssupport/latest/user/getting-started.html).
-- For contributing guidelines, refer to [CONTRIBUTING](CONTRIBUTING.md).
+- For contributing guidelines, refer to [CONTRIBUTING](../CONTRIBUTING.md).
 
 ## Contributing
 
-See [CONTRIBUTING](CONTRIBUTING.md#security-issue-notifications) for more information.
+See [CONTRIBUTING](../CONTRIBUTING.md#security-issue-notifications) for more information.
 
 ## License
 
-This project is licensed under the Apache-2.0 License. See the [LICENSE](LICENSE) file.
+This project is licensed under the MIT-0 License. See the [LICENSE](../LICENSE) file.
 
 ## Working with this CDK Python project
 
